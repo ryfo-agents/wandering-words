@@ -1,22 +1,514 @@
 [
-  {"text":"Not all those who wander are lost.","source":"The Fellowship of the Ring"},
-  {"text":"All that is gold does not glitter.","source":"The Fellowship of the Ring"},
-  {"text":"The road goes ever on and on.","source":"The Fellowship of the Ring"},
-  {"text":"Even the smallest person can change the course of the future.","source":"The Fellowship of the Ring"},
-  {"text":"Courage will now be your best defence against the storm.","source":"The Return of the King"},
-  {"text":"There is some good in this world, and it is worth fighting for.","source":"The Two Towers"},
-  {"text":"Faithless is he that says farewell when the road darkens.","source":"The Fellowship of the Ring"},
-  {"text":"The world is full enough of hurts and mischances without wars.","source":"The Return of the King"},
-  {"text":"I will not say: do not weep; for not all tears are an evil.","source":"The Return of the King"},
-  {"text":"The wise speak only of what they know.","source":"The Fellowship of the Ring"},
-  {"text":"Deeds will not be less valiant because they are unpraised.","source":"The Return of the King"},
-  {"text":"Short cuts make long delays.","source":"The Fellowship of the Ring"},
-  {"text":"Where there is life there is hope, and need of vittles.","source":"The Two Towers"},
-  {"text":"It is useless to meet revenge with revenge.","source":"The Return of the King"},
-  {"text":"The treacherous are ever distrustful.","source":"The Fellowship of the Ring"},
-  {"text":"The old that is strong does not wither.","source":"The Fellowship of the Ring"},
-  {"text":"The praise of the praiseworthy is above all rewards.","source":"The Two Towers"},
-  {"text":"He that breaks a thing to find out what it is has left the path of wisdom.","source":"The Fellowship of the Ring"},
-  {"text":"The wide world is all about you: you can fence yourselves in.","source":"The Fellowship of the Ring"},
-  {"text":"The hasty stroke goes oft astray.","source":"The Two Towers"}
+  {
+    "text": "Not all those who wander are lost.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "All that is gold does not glitter.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "The road goes ever on and on.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "Even the smallest person can change the course of the future.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "Courage will now be your best defence against the storm.",
+    "source": "The Return of the King"
+  },
+  {
+    "text": "There is some good in this world, and it is worth fighting for.",
+    "source": "The Two Towers"
+  },
+  {
+    "text": "Faithless is he that says farewell when the road darkens.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "The world is full enough of hurts and mischances without wars.",
+    "source": "The Return of the King"
+  },
+  {
+    "text": "I will not say: do not weep; for not all tears are an evil.",
+    "source": "The Return of the King"
+  },
+  {
+    "text": "The wise speak only of what they know.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "Deeds will not be less valiant because they are unpraised.",
+    "source": "The Return of the King"
+  },
+  {
+    "text": "Short cuts make long delays.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "Where there is life there is hope, and need of vittles.",
+    "source": "The Two Towers"
+  },
+  {
+    "text": "It is useless to meet revenge with revenge.",
+    "source": "The Return of the King"
+  },
+  {
+    "text": "The treacherous are ever distrustful.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "The old that is strong does not wither.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "The praise of the praiseworthy is above all rewards.",
+    "source": "The Two Towers"
+  },
+  {
+    "text": "He that breaks a thing to find out what it is has left the path of wisdom.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "The wide world is all about you: you can fence yourselves in.",
+    "source": "The Fellowship of the Ring"
+  },
+  {
+    "text": "The hasty stroke goes oft astray.",
+    "source": "The Two Towers"
+  },
+  {
+    "text": "In a hole in the ground there lived a hobbit.",
+    "source": "The Hobbit, Chapter I - An Unexpected Party"
+  },
+  {
+    "text": "I am looking for someone to share in an adventure that I am arranging, and it’s very difficult to find anyone.",
+    "source": "The Hobbit, Chapter I - An Unexpected Party"
+  },
+  {
+    "text": "We are plain quiet folk and have no use for adventures.",
+    "source": "The Hobbit, Chapter I - An Unexpected Party"
+  },
+  {
+    "text": "What a lot of things you do use Good morning for!",
+    "source": "The Hobbit, Chapter I - An Unexpected Party"
+  },
+  {
+    "text": "We don’t want any adventures here, thank you! You might try over The Hill or across The Water.",
+    "source": "The Hobbit, Chapter I - An Unexpected Party"
+  },
+  {
+    "text": "I am Gandalf, and Gandalf means me!",
+    "source": "The Hobbit, Chapter I - An Unexpected Party"
+  },
+  {
+    "text": "Don’t be a fool, Bilbo Baggins!",
+    "source": "The Hobbit, Chapter II - Roast Mutton"
+  },
+  {
+    "text": "Mutton yesterday, mutton today, and blimey, if it don’t look like mutton again tomorrer,",
+    "source": "The Hobbit, Chapter II - Roast Mutton"
+  },
+  {
+    "text": "Bother burgling and everything to do with it! I wish I was at home in my nice hole by the fire, with the kettle just beginning to sing!",
+    "source": "The Hobbit, Chapter II - Roast Mutton"
+  },
+  {
+    "text": "You must go on and find out all about that light, and what it is for, and if all is perfectly safe and canny,",
+    "source": "The Hobbit, Chapter II - Roast Mutton"
+  },
+  {
+    "text": "Now scuttle off, and come back quick, if all is well. If not, come back if you can! If you can’t, hoot twice like a barn-owl and once like a screech-owl, and we will do what we can.",
+    "source": "The Hobbit, Chapter II - Roast Mutton"
+  },
+  {
+    "text": "Dawn take you all, and be stone to you!",
+    "source": "The Hobbit, Chapter II - Roast Mutton"
+  },
+  {
+    "text": "Welcome to the valley!",
+    "source": "The Hobbit, Chapter III - A Short Rest"
+  },
+  {
+    "text": "Moon-letters are rune-letters, but you cannot see them,",
+    "source": "The Hobbit, Chapter III - A Short Rest"
+  },
+  {
+    "text": "and the setting sun with the last light of Durin’s Day will shine upon the key-hole.",
+    "source": "The Hobbit, Chapter III - A Short Rest"
+  },
+  {
+    "text": "He was the father of the fathers of the eldest race of Dwarves, the Longbeards, and my first ancestor: I am his heir.",
+    "source": "The Hobbit, Chapter III - A Short Rest"
+  },
+  {
+    "text": "Valleys have ears, and some elves have over merry tongues. Good night!",
+    "source": "The Hobbit, Chapter III - A Short Rest"
+  },
+  {
+    "text": "It is long enough without watering it.",
+    "source": "The Hobbit, Chapter III - A Short Rest"
+  },
+  {
+    "text": "If we don’t get blown off, or drowned, or struck by lightning, we shall be picked up by some giant and kicked sky-high for a football.",
+    "source": "The Hobbit, Chapter IV - Over Hill and under Hill"
+  },
+  {
+    "text": "Why, O why did I ever leave my hobbit-hole!",
+    "source": "The Hobbit, Chapter IV - Over Hill and under Hill"
+  },
+  {
+    "text": "Why, O why did I ever bring a wretched little hobbit on a treasure hunt!",
+    "source": "The Hobbit, Chapter IV - Over Hill and under Hill"
+  },
+  {
+    "text": "Slash them! Beat them! Bite them! Gnash them! Take them away to dark holes full of snakes, and never let them see the light again!",
+    "source": "The Hobbit, Chapter IV - Over Hill and under Hill"
+  },
+  {
+    "text": "Murderers and elf-friends!",
+    "source": "The Hobbit, Chapter IV - Over Hill and under Hill"
+  },
+  {
+    "text": "We sheltered from a storm in what seemed a convenient cave and unused; nothing was further from our thoughts than inconveniencing goblins in any way whatever.",
+    "source": "The Hobbit, Chapter IV - Over Hill and under Hill"
+  },
+  {
+    "text": "Bless us and splash us, my precioussss! I guess it’s a choice feast; at least a tasty morsel it’d make us, gollum!",
+    "source": "The Hobbit, Chapter V - Riddles in the Dark"
+  },
+  {
+    "text": "I am Mr. Bilbo Baggins. I have lost the dwarves and I have lost the wizard, and I don’t know where I am; and I don’t want to know, if only I can get away.",
+    "source": "The Hobbit, Chapter V - Riddles in the Dark"
+  },
+  {
+    "text": "What have I got in my pocket?",
+    "source": "The Hobbit, Chapter V - Riddles in the Dark"
+  },
+  {
+    "text": "It isn’t fair, my precious, is it, to ask us what it’s got in its nassty little pocketses?",
+    "source": "The Hobbit, Chapter V - Riddles in the Dark"
+  },
+  {
+    "text": "A promise is a promise.",
+    "source": "The Hobbit, Chapter V - Riddles in the Dark"
+  },
+  {
+    "text": "Not a riddle, precious, no.",
+    "source": "The Hobbit, Chapter V - Riddles in the Dark"
+  },
+  {
+    "text": "Thief, thief, thief! Baggins! We hates it, we hates it, we hates it for ever!",
+    "source": "The Hobbit, Chapter V - Riddles in the Dark"
+  },
+  {
+    "text": "I gave you a good long chance just now.",
+    "source": "The Hobbit, Chapter V - Riddles in the Dark"
+  },
+  {
+    "text": "It must make haste, haste!",
+    "source": "The Hobbit, Chapter V - Riddles in the Dark"
+  },
+  {
+    "text": "What shall we do, what shall we do!",
+    "source": "The Hobbit, Chapter VI - Out of the Frying-Pan into the Fire"
+  },
+  {
+    "text": "My toes are all bruised and bent, and my legs ache, and my stomach is wagging like an empty sack.",
+    "source": "The Hobbit, Chapter VI - Out of the Frying-Pan into the Fire"
+  },
+  {
+    "text": "Nonsense! We are going to turn aside here out of the path of the slide. We must be quick! Look at the light!",
+    "source": "The Hobbit, Chapter VI - Out of the Frying-Pan into the Fire"
+  },
+  {
+    "text": "Take us where and as far as you will! We are already deeply obliged to you. But in the meantime we are famished with hunger.",
+    "source": "The Hobbit, Chapter VI - Out of the Frying-Pan into the Fire"
+  },
+  {
+    "text": "Now I know what a piece of bacon feels like when it is suddenly picked out of the pan on a fork and put back on the shelf!",
+    "source": "The Hobbit, Chapter VI - Out of the Frying-Pan into the Fire"
+  },
+  {
+    "text": "Fly away little birds! Fly away if you can! Come down little birds, or you will get roasted in your nests! Sing, sing little birds! Why don’t you sing?",
+    "source": "The Hobbit, Chapter VI - Out of the Frying-Pan into the Fire"
+  },
+  {
+    "text": "May the wind under your wings bear you where the sun sails and the moon walks,",
+    "source": "The Hobbit, Chapter VII - Queer Lodgings"
+  },
+  {
+    "text": "Good gracious heavens, no, no, NO, NO!",
+    "source": "The Hobbit, Chapter VII - Queer Lodgings"
+  },
+  {
+    "text": "One or three you meant, I see!",
+    "source": "The Hobbit, Chapter VII - Queer Lodgings"
+  },
+  {
+    "text": "But these aren’t hobbits, they are dwarves!",
+    "source": "The Hobbit, Chapter VII - Queer Lodgings"
+  },
+  {
+    "text": "Don’t pretend that goblins can’t count. They can. Twelve isn’t fifteen and they know it.",
+    "source": "The Hobbit, Chapter VII - Queer Lodgings"
+  },
+  {
+    "text": "Well, now there are fifteen of you; and since goblins can count, I suppose that is all that there were up the trees. Now perhaps we can finish this story without any more interruptions.",
+    "source": "The Hobbit, Chapter VII - Queer Lodgings"
+  },
+  {
+    "text": "I have heard of you, if you have not heard of me; but perhaps you have heard of my good cousin Radagast who lives near the Southern borders of Mirkwood?",
+    "source": "The Hobbit, Chapter VII - Queer Lodgings"
+  },
+  {
+    "text": "The greatest of the forests of the Northern world. I hope you like the look of it. Now you must send back these excellent ponies you have borrowed.",
+    "source": "The Hobbit, Chapter VII - Queer Lodgings"
+  },
+  {
+    "text": "A couple of feet and you would have dropped it on to the boat. Try again. I don’t suppose the magic is strong enough to hurt you, if you just touch a bit of wet rope.",
+    "source": "The Hobbit, Chapter VIII - Flies and Spiders"
+  },
+  {
+    "text": "What a mess we are in now! We! I only wish it was we: it is horrible being all alone.",
+    "source": "The Hobbit, Chapter VIII - Flies and Spiders"
+  },
+  {
+    "text": "I shall draw the spiders off, if I can; and you must keep together and make in the opposite direction.",
+    "source": "The Hobbit, Chapter VIII - Flies and Spiders"
+  },
+  {
+    "text": "Gollum! Well I’m blest! So that’s how he sneaked past me, is it? Now I know! Just crept quietly along did you, Mr. Baggins? Buttons all over the doorstep!",
+    "source": "The Hobbit, Chapter VIII - Flies and Spiders"
+  },
+  {
+    "text": "The forest goes on for ever and ever and ever in all directions! Whatever shall we do? And what is the use of sending a hobbit!",
+    "source": "The Hobbit, Chapter VIII - Flies and Spiders"
+  },
+  {
+    "text": "O! why did we not remember Beorn’s advice, and Gandalf’s!",
+    "source": "The Hobbit, Chapter VIII - Flies and Spiders"
+  },
+  {
+    "text": "This is the dreariest and dullest part of all this wretched, tiresome, uncomfortable adventure! I wish I was back in my hobbit-hole by my own warm fireside with the lamp shining!",
+    "source": "The Hobbit, Chapter IX - Barrels Out of Bond"
+  },
+  {
+    "text": "Is it a crime to be lost in the forest, to be hungry and thirsty, to be trapped by spiders? Are the spiders your tame beasts or your pets, if killing them makes you angry?",
+    "source": "The Hobbit, Chapter IX - Barrels Out of Bond"
+  },
+  {
+    "text": "Gandalf spoke true, as usual! A pretty fine burglar you make, it seems, when the time comes. I am sure we are all for ever at your service, whatever happens after this. But what comes next?",
+    "source": "The Hobbit, Chapter IX - Barrels Out of Bond"
+  },
+  {
+    "text": "On your head be it, if the king’s full buttertubs and his best wine is pushed into the river for the Lake-men to feast on for nothing!",
+    "source": "The Hobbit, Chapter IX - Barrels Out of Bond"
+  },
+  {
+    "text": "We shall be bruised and battered to pieces, and drowned too, for certain!",
+    "source": "The Hobbit, Chapter IX - Barrels Out of Bond"
+  },
+  {
+    "text": "Thorin son of Thrain son of Thror King under the Mountain!",
+    "source": "The Hobbit, Chapter X - A Warm Welcome"
+  },
+  {
+    "text": "We have no need of weapons, who return at last to our own as spoken of old. Nor could we fight against so many. Take us to your master!",
+    "source": "The Hobbit, Chapter X - A Warm Welcome"
+  },
+  {
+    "text": "But lock nor bar may hinder the homecoming spoken of old. Nor is this town in the Wood-elves’ realm.",
+    "source": "The Hobbit, Chapter X - A Warm Welcome"
+  },
+  {
+    "text": "It is true that we were wrongfully waylaid by the Elvenking and imprisoned without cause as we journeyed back to our own land,",
+    "source": "The Hobbit, Chapter X - A Warm Welcome"
+  },
+  {
+    "text": "There lies all that is left of Dale,",
+    "source": "The Hobbit, Chapter XI - On the Doorstep"
+  },
+  {
+    "text": "The mountain’s sides were green with woods and all the sheltered valley rich and pleasant in the days when the bells rang in that town.",
+    "source": "The Hobbit, Chapter XI - On the Doorstep"
+  },
+  {
+    "text": "The key that went with the map! Try it now while there is still time!",
+    "source": "The Hobbit, Chapter XI - On the Doorstep"
+  },
+  {
+    "text": "You said sitting on the doorstep and thinking would be my job, not to mention getting inside, so I am sitting and thinking.",
+    "source": "The Hobbit, Chapter XI - On the Doorstep"
+  },
+  {
+    "text": "We can do no good here! And I don’t like these dark birds, they look like spies of evil.",
+    "source": "The Hobbit, Chapter XI - On the Doorstep"
+  },
+  {
+    "text": "I am he that walks unseen.",
+    "source": "The Hobbit, Chapter XII - Inside Information"
+  },
+  {
+    "text": "I am the clue-finder, the web-cutter, the stinging fly. I was chosen for the lucky number.",
+    "source": "The Hobbit, Chapter XII - Inside Information"
+  },
+  {
+    "text": "My armour is like tenfold shields, my teeth are swords, my claws spears, the shock of my tail a thunderbolt, my wings a hurricane, and my breath death!",
+    "source": "The Hobbit, Chapter XII - Inside Information"
+  },
+  {
+    "text": "Old fool! Why, there is a large patch in the hollow of his left breast as bare as a snail out of its shell!",
+    "source": "The Hobbit, Chapter XII - Inside Information"
+  },
+  {
+    "text": "Truly there can no-where be found the equal of Lord Smaug the Impenetrable. What magnificence to possess a waistcoat of fine diamonds!",
+    "source": "The Hobbit, Chapter XII - Inside Information"
+  },
+  {
+    "text": "I did not come for presents. I only wished to have a look at you and see if you were truly as great as tales say. I did not believe them.",
+    "source": "The Hobbit, Chapter XII - Inside Information"
+  },
+  {
+    "text": "Well, thief! I smell you and I feel your air. I hear your breath. Come along! Help yourself again, there is plenty and to spare!",
+    "source": "The Hobbit, Chapter XII - Inside Information"
+  },
+  {
+    "text": "You have nice manners for a thief and a liar,",
+    "source": "The Hobbit, Chapter XII - Inside Information"
+  },
+  {
+    "text": "I am armoured above and below with iron scales and hard gems. No blade can pierce me.",
+    "source": "The Hobbit, Chapter XII - Inside Information"
+  },
+  {
+    "text": "I must feel the wind on my face soon or die. I think I would rather be smashed by Smaug in the open than suffocate in here!",
+    "source": "The Hobbit, Chapter XIII - Not at Home"
+  },
+  {
+    "text": "Now I am a burglar indeed!",
+    "source": "The Hobbit, Chapter XIII - Not at Home"
+  },
+  {
+    "text": "The light’s gone out! Someone come and find me and help me!",
+    "source": "The Hobbit, Chapter XIII - Not at Home"
+  },
+  {
+    "text": "Here is the first payment of your reward! Cast off your old coat and put on this!",
+    "source": "The Hobbit, Chapter XIII - Not at Home"
+  },
+  {
+    "text": "I never expected to be looking out of this door. And I never expected to be so pleased to see the sun again, and to feel the wind on my face. But, ow! this wind is cold!",
+    "source": "The Hobbit, Chapter XIII - Not at Home"
+  },
+  {
+    "text": "Don’t call my palace a nasty hole! You wait till it has been cleaned and redecorated!",
+    "source": "The Hobbit, Chapter XIII - Not at Home"
+  },
+  {
+    "text": "The dragon is coming or I am a fool!",
+    "source": "The Hobbit, Chapter XIV - Fire and Water"
+  },
+  {
+    "text": "Cut the bridges! To arms! To arms!",
+    "source": "The Hobbit, Chapter XIV - Fire and Water"
+  },
+  {
+    "text": "He dived from Esgaroth, when the enemy was slain. I am Bard, of the line of Girion; I am the slayer of the dragon!",
+    "source": "The Hobbit, Chapter XIV - Fire and Water"
+  },
+  {
+    "text": "Why waste words and wrath on those unhappy creatures? Doubtless they perished first in fire, before Smaug came to us.",
+    "source": "The Hobbit, Chapter XIV - Fire and Water"
+  },
+  {
+    "text": "The time has gone for the autumn wanderings; and these are birds that dwell always in the land; there are starlings and flocks of finches; and far off there are many carrion birds as if a battle were afoot!",
+    "source": "The Hobbit, Chapter XV - The Gathering of the Clouds"
+  },
+  {
+    "text": "But you are not dead, and we are not robbers. Moreover the wealthy may have pity beyond right on the needy that befriended them when they were in want. And still my other claims remain unanswered.",
+    "source": "The Hobbit, Chapter XV - The Gathering of the Clouds"
+  },
+  {
+    "text": "The Elvenking is my friend, and he has succoured the people of the Lake in their need, though they had no claim but friendship on him,",
+    "source": "The Hobbit, Chapter XV - The Gathering of the Clouds"
+  },
+  {
+    "text": "the Heart of the Mountain; and it is also the heart of Thorin. He values it above a river of gold. I give it to you. It will aid you in your bargaining.",
+    "source": "The Hobbit, Chapter XVI - A Thief in the Night"
+  },
+  {
+    "text": "That stone of all the treasure I name unto myself, and I will be avenged on anyone who finds it and withholds it.",
+    "source": "The Hobbit, Chapter XVI - A Thief in the Night"
+  },
+  {
+    "text": "I am tired of stairs and stone passages. I would give a good deal for the feel of grass at my toes.",
+    "source": "The Hobbit, Chapter XVI - A Thief in the Night"
+  },
+  {
+    "text": "But I don’t think I ought to leave my friends like this, after all we have gone through together. And I promised to wake old Bombur at midnight, too! Really I must be going, and quickly.",
+    "source": "The Hobbit, Chapter XVI - A Thief in the Night"
+  },
+  {
+    "text": "By the beard of Durin! I wish I had Gandalf here! Curse him for his choice of you! May his beard wither! As for you I will throw you to the rocks!",
+    "source": "The Hobbit, Chapter XVII - The Clouds Burst"
+  },
+  {
+    "text": "Never again will I have dealings with any wizard or his friends. What have you to say, you descendant of rats?",
+    "source": "The Hobbit, Chapter XVII - The Clouds Burst"
+  },
+  {
+    "text": "You have mail upon you, which was made by my folk, and is too good for you. It cannot be pierced by arrows; but if you do not hasten, I will sting your miserable feet. So be swift!",
+    "source": "The Hobbit, Chapter XVII - The Clouds Burst"
+  },
+  {
+    "text": "To the Mountain! Let us take our places while there is yet time!",
+    "source": "The Hobbit, Chapter XVII - The Clouds Burst"
+  },
+  {
+    "text": "Farewell, King under the Mountain!",
+    "source": "The Hobbit, Chapter XVIII - The Return Journey"
+  },
+  {
+    "text": "May it bring good fortune to all his folk that dwell here after!",
+    "source": "The Hobbit, Chapter XVIII - The Return Journey"
+  },
+  {
+    "text": "There let it lie till the Mountain falls!",
+    "source": "The Hobbit, Chapter XVIII - The Return Journey"
+  },
+  {
+    "text": "Merry be the greenwood, while the world is yet young! And merry be all your folk!",
+    "source": "The Hobbit, Chapter XVIII - The Return Journey"
+  },
+  {
+    "text": "May you ever appear where you are most needed and least expected! The oftener you appear in my halls the better shall I be pleased!",
+    "source": "The Hobbit, Chapter XVIII - The Return Journey"
+  },
+  {
+    "text": "So comes snow after fire, and even dragons have their ending!",
+    "source": "The Hobbit, Chapter XVIII - The Return Journey"
+  },
+  {
+    "text": "I wish now only to be in my own arm-chair!",
+    "source": "The Hobbit, Chapter XVIII - The Return Journey"
+  },
+  {
+    "text": "What time by the moon is this? Your lullaby would waken a drunken goblin! Yet I thank you.",
+    "source": "The Hobbit, Chapter XIX - The Last Stage"
+  },
+  {
+    "text": "It is drawing towards dawn, and you have slept now since the night’s beginning. Tomorrow, perhaps, you will be cured of weariness.",
+    "source": "The Hobbit, Chapter XIX - The Last Stage"
+  },
+  {
+    "text": "But our back is to legends and we are coming home. I suppose this is the first taste of it.",
+    "source": "The Hobbit, Chapter XIX - The Last Stage"
+  },
+  {
+    "text": "but I fear that will not come about in this age of the world, or for many after.",
+    "source": "The Hobbit, Chapter XIX - The Last Stage"
+  }
 ]
