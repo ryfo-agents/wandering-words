@@ -4,46 +4,284 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A quiet daily Tolkien quote companion for readers who keep wandering.">
-  <title>Wandering Words — A Tolkien quote companion</title>
+  <title>Wandering Words: A Tolkien quote companion</title>
   <style>
-    :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    :root {
+      color-scheme: light;
+      --ink: #142626;
+      --ink-soft: #465855;
+      --teal: #1d5b57;
+      --teal-deep: #154541;
+      --paper: #fdfbf5;
+      --line: rgba(29, 91, 87, 0.22);
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
     * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; color: #f8fafc; background: #07111f; }
-    body::before { content: ""; position: fixed; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% -10%, rgb(217 170 77 / .22), transparent 45%), linear-gradient(135deg, rgb(15 23 42 / .4), transparent 55%); }
-    .shell { position: relative; min-height: 100vh; display: grid; place-items: center; padding: 1.25rem; }
-    .card { width: min(760px, 100%); padding: clamp(1.5rem, 6vw, 4.5rem); text-align: center; background: rgb(15 23 42 / .78); border: 1px solid rgb(217 170 77 / .35); border-radius: 28px; box-shadow: 0 2rem 6rem rgb(0 0 0 / .32); backdrop-filter: blur(14px); }
-    .mark { display: inline-grid; place-items: center; width: 3rem; height: 3rem; margin-bottom: 1.25rem; color: #07111f; font-family: Georgia, serif; font-size: 1.5rem; font-weight: 700; background: #d9aa4d; border-radius: 50%; }
-    .eyebrow { margin: 0 0 .75rem; color: #d9aa4d; font-size: .75rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
-    h1 { margin: 0; font-family: Georgia, serif; font-size: clamp(2.2rem, 8vw, 4.8rem); font-weight: 500; letter-spacing: -.04em; }
-    .intro { max-width: 34rem; margin: 1rem auto 0; color: #a8b4c5; line-height: 1.6; }
-    blockquote { margin: clamp(2rem, 8vw, 4rem) auto 0; max-width: 42rem; font-family: Georgia, serif; font-size: clamp(1.7rem, 5vw, 3.1rem); line-height: 1.2; }
-    blockquote::before { content: "“"; color: #d9aa4d; }
-    blockquote::after { content: "”"; color: #d9aa4d; }
-    cite { display: block; margin-top: 1.25rem; color: #cbd5e1; font-style: normal; }
-    .actions { display: flex; justify-content: center; gap: .75rem; margin-top: 2rem; }
-    button { border: 1px solid rgb(217 170 77 / .65); border-radius: 999px; padding: .75rem 1.1rem; color: #07111f; background: #d9aa4d; font: inherit; font-weight: 750; cursor: pointer; }
-    button.secondary { color: #f8fafc; background: transparent; }
-    button:hover { filter: brightness(1.08); }
-    button:focus-visible { outline: 3px solid #fef3c7; outline-offset: 3px; }
-    .footer { margin: 2.5rem 0 0; color: #718096; font-size: .75rem; line-height: 1.5; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      overflow: hidden;
+      background: var(--paper);
+    }
+
+    .backdrop img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 42%;
+      filter: saturate(1.02) contrast(1.01);
+    }
+
+    .backdrop::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg,
+        rgba(253, 251, 245, 0.94) 0%,
+        rgba(253, 251, 245, 0.9) 42%,
+        rgba(247, 242, 231, 0.94) 100%);
+    }
+
+    .frame {
+      position: fixed;
+      inset: 12px;
+      z-index: 1;
+      border: 1px solid rgba(29, 91, 87, 0.2);
+      border-radius: 22px;
+      pointer-events: none;
+    }
+
+    .shell {
+      position: relative;
+      z-index: 2;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+    }
+
+    .card {
+      position: relative;
+      width: min(720px, 100%);
+      padding: clamp(1.75rem, 6vw, 4.25rem);
+      text-align: center;
+      background: rgba(255, 253, 247, 0.84);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      box-shadow:
+        0 30px 70px rgba(20, 45, 40, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(10px) saturate(1.05);
+      -webkit-backdrop-filter: blur(10px) saturate(1.05);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid rgba(29, 91, 87, 0.16);
+      border-radius: 18px;
+      pointer-events: none;
+    }
+
+    .mark {
+      position: relative;
+      display: inline-grid;
+      place-items: center;
+      width: 3.25rem;
+      height: 3.25rem;
+      margin-bottom: 1.35rem;
+      color: var(--paper);
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 700;
+      background: var(--teal);
+      border-radius: 50%;
+      box-shadow: inset 0 0 0 4px rgba(253, 251, 245, 0.22);
+    }
+
+    .eyebrow {
+      position: relative;
+      margin: 0 0 0.85rem;
+      color: var(--teal);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      position: relative;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(2.1rem, 7vw, 3.6rem);
+      font-weight: 500;
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    .rule {
+      width: min(10rem, 45%);
+      margin: 1.15rem auto 0;
+      opacity: 0.75;
+    }
+
+    .rule svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .intro {
+      position: relative;
+      max-width: 33rem;
+      margin: 1rem auto 0;
+      color: var(--ink-soft);
+      line-height: 1.65;
+    }
+
+    blockquote {
+      position: relative;
+      margin: clamp(1.9rem, 6vw, 3.1rem) auto 0;
+      max-width: 38rem;
+      font-family: var(--serif);
+      font-size: clamp(1.65rem, 4.9vw, 2.85rem);
+      line-height: 1.22;
+      color: #102327;
+      text-wrap: balance;
+    }
+
+    cite {
+      position: relative;
+      display: block;
+      margin-top: 1.35rem;
+      color: var(--ink-soft);
+      font-style: normal;
+      font-size: 0.98rem;
+    }
+
+    .actions {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 2rem;
+    }
+
+    button {
+      border: 1px solid transparent;
+      border-radius: 999px;
+      padding: 0.8rem 1.2rem;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, filter 0.15s ease;
+    }
+
+    button#new-quote {
+      color: var(--paper);
+      background: var(--teal);
+      border-color: var(--teal);
+    }
+
+    button#new-quote:hover {
+      background: var(--teal-deep);
+      border-color: var(--teal-deep);
+      filter: none;
+    }
+
+    button#copy-quote {
+      color: var(--teal);
+      background: transparent;
+      border-color: rgba(29, 91, 87, 0.4);
+    }
+
+    button#copy-quote:hover {
+      background: rgba(29, 91, 87, 0.08);
+    }
+
+    button:focus-visible {
+      outline: 3px solid #b98a3e;
+      outline-offset: 3px;
+    }
+
+    .footer {
+      position: relative;
+      margin: 2.1rem 0 0;
+      color: #6b7772;
+      font-size: 0.72rem;
+      line-height: 1.55;
+    }
+
+    .footer strong {
+      color: #4b5b59;
+      font-weight: 700;
+    }
+
+    @media (max-width: 520px) {
+      .frame { inset: 6px; border-radius: 14px; }
+      .shell { padding: 0.9rem; }
+      .card { border-radius: 20px; }
+      .card::before { inset: 7px; border-radius: 13px; }
+      .actions { flex-direction: column; }
+      button { width: 100%; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
   </style>
 </head>
 <body>
+  <div class="backdrop" aria-hidden="true">
+    <img src="background.jpg" alt="">
+  </div>
+  <div class="frame" aria-hidden="true"></div>
+
   <main class="shell">
     <section class="card" aria-live="polite">
       <div class="mark" aria-hidden="true">✦</div>
       <p class="eyebrow">A Tolkien quote companion</p>
       <h1>Wandering Words</h1>
+
+      <div class="rule" aria-hidden="true">
+        <svg viewBox="0 0 120 12" preserveAspectRatio="none">
+          <path d="M0 6 Q15 0 30 6 T60 6 T90 6 T120 6" fill="none" stroke="#1d5b57" stroke-width="1.2" opacity="0.65"/>
+        </svg>
+      </div>
+
       <p class="intro">A small pause for readers who find something worth carrying on every road.</p>
       <blockquote id="quote">Loading a thought for the road…</blockquote>
       <cite id="source"></cite>
+
       <div class="actions">
         <button id="new-quote" type="button">Another thought</button>
         <button id="copy-quote" class="secondary" type="button">Copy quote</button>
       </div>
-      <p class="footer">Unofficial fan project. Not affiliated with or endorsed by the Tolkien Estate.</p>
+
+      <p class="footer">
+        Unofficial fan project. Not affiliated with or endorsed by the Tolkien Estate.<br>
+        <strong>Background:</strong> J.R.R. Tolkien, <em>Bilbo comes to the Huts of the Raft-elves</em>.
+      </p>
     </section>
   </main>
+
   <script>
     let quotes = [];
     let current = null;
@@ -52,7 +290,7 @@
       if (!quotes.length) return;
       current = quotes[Math.floor(Math.random() * quotes.length)];
       document.querySelector('#quote').textContent = current.text;
-      document.querySelector('#source').textContent = `— ${current.source}`;
+      document.querySelector('#source').textContent = `· ${current.source}`;
     }
 
     fetch('./quotes.json', { cache: 'no-store' })
@@ -69,7 +307,7 @@
     document.querySelector('#new-quote').addEventListener('click', chooseQuote);
     document.querySelector('#copy-quote').addEventListener('click', async event => {
       if (!current) return;
-      await navigator.clipboard.writeText(`“${current.text}” — ${current.source}`);
+      await navigator.clipboard.writeText(`“${current.text}” · ${current.source}`);
       event.currentTarget.textContent = 'Copied';
       setTimeout(() => { event.currentTarget.textContent = 'Copy quote'; }, 1400);
     });
